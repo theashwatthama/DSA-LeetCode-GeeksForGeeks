@@ -162,6 +162,7 @@ Made with ☕ and consistent practice by [@theashwatthama](https://github.com/th
 | [0739-daily-temperatures](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0875-koko-eating-bananas) |
+| [0904-fruit-into-baskets](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0986-interval-list-intersections](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0986-interval-list-intersections) |
@@ -238,6 +239,7 @@ Made with ☕ and consistent practice by [@theashwatthama](https://github.com/th
 | [0560-subarray-sum-equals-k](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0560-subarray-sum-equals-k) |
 | [0692-top-k-frequent-words](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0767-reorganize-string) |
+| [0904-fruit-into-baskets](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/1189-maximum-number-of-balloons) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -486,6 +488,7 @@ Made with ☕ and consistent practice by [@theashwatthama](https://github.com/th
 | [0003-longest-substring-without-repeating-characters](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0209-minimum-size-subarray-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0904-fruit-into-baskets](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/0904-fruit-into-baskets) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/theashwatthama/DSA-LeetCode-GeeksForGeeks/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Bracket Sequences
 |  |
